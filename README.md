@@ -20,5 +20,6 @@ A list of daily puzzle games to play on your own or with friends.
 • [Bladee Heardle](https://bladeeheardle.com/)
 • [Disorderly](https://playdisorderly.com/)
 • [enclose.horse](https://enclose.horse/)
+• [Triptych](https://triptychgame.app/)
 
 Many more: [dles.aukspot.com](https://dles.aukspot.com/)
