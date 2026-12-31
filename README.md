@@ -13,6 +13,7 @@ A list of daily puzzle games to play on your own or with friends.
 • [TimeGuessr](https://timeguessr.com/)
 • [Juxtastat](https://urbanstats.org/quiz.html)
 • [ChronoPhoto](https://www.chronophoto.app/)
+• [PikuGo Morning](https://pikugo.com/)
 • [Gamedle](https://www.gamedle.wtf/)
 • [Guess The.Game](https://guessthe.game/)
 • [Costcodle](https://costcodle.com/)
